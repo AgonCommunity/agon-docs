@@ -5,19 +5,19 @@
 #   cd /github/agon-docs
 #   python -m venv venv
 #   source venv/bin/activate
-#   pip install mkdocs-material
-#   mkdocs new .
+#   pip install -r requirements.txt
 #   mkdocs serve
 #
 # The last command should eventually print something like
-#   Serving on http://127.0.0.1:8000/
+#   Serving on http://127.0.0.1:8000/agon-docs/
 # and you can open that URL in a local brower. If you are locally editing
 # the documentation, leave the server process running and the browser
 # pages will auto-reload as you save edits.
 #
 
 site_name: "Community Agon Platform documentation"
-repo_url: https://github.com/AgonPlatform/agon-docs
+site_url: https://agoncommunity.github.io/agon-docs/
+repo_url: https://github.com/AgonCommunity/agon-docs
 repo_name: contribute
 edit_uri: edit/main/docs/
 theme:

@@ -13,7 +13,7 @@ The following questions (and answers) on using the Agon platform are below:
 
 No, and there are no immediate plans on doing this to reduce the amount of time spent doing documentation.
 
-This documentation however is all [open source](https://github.com/AgonPlatform/agon-docs), and written in [Markdown](https://www.markdownguide.org) format.  Pull requests suggesting changes to the documentation are always welcome.
+This documentation however is all [open source](https://github.com/AgonCommunity/agon-docs), and written in [Markdown](https://www.markdownguide.org) format.  Pull requests suggesting changes to the documentation are always welcome.
 
 ## Is the Agon open source?
 
@@ -284,7 +284,7 @@ There is an excellent Forth implementation available [here](https://github.com/l
 
 ## Is there some in-depth API documentation available for me to look at?
 
-The community is building out [at set of markdown documents](https://github.com/AgonPlatform/agon-docs) to detail several aspects. These are extremely useful to a programmer.
+The community is building out [at set of markdown documents](https://github.com/AgonCommunity/agon-docs) to detail several aspects. These are extremely useful to a programmer.
 
 ## Is there a documented memory map available to me as a programmer?
 
@@ -304,7 +304,7 @@ All suggestions are welcome, though the developers will be concentrating on key 
 
 ## Why is feature {x} not documented anywhere?
 
-You might have found an opportunity to make a valuable contribution to the Agon community. Take a look at the community [documentation](https://github.com/AgonPlatform/agon-docs) and create a pull request.
+You might have found an opportunity to make a valuable contribution to the Agon community. Take a look at the community [documentation](https://github.com/AgonCommunity/agon-docs) and create a pull request.
 
 ## I'd like to discuss my project or ideas with like-minded people
 

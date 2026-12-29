@@ -4,11 +4,11 @@ This is the community-driven documentation for the Agon Platform, covering the A
 
 This site is intended to supercede the official documentation, and to provide a more comprehensive and up-to-date guide to the Agon Platform.  It is intended to be a living document, and to be updated as new features are added to the platform.
 
-The original documentation for Quark firmware can be found [here](https://github.com/breakintoprogram/agon-docs/wiki). This community documentation was started because GitHub's wiki system does not allow easy contributions by users, and the original documentation contains some errors and omissions.  We don't use the wiki here, but just markdown files which are also automatically generated into a [website](https://agonplatform.github.io/agon-docs/).
+The original documentation for Quark firmware can be found [here](https://github.com/breakintoprogram/agon-docs/wiki). This community documentation was started because GitHub's wiki system does not allow easy contributions by users, and the original documentation contains some errors and omissions.  We don't use the wiki here, but just markdown files which are also automatically generated into a [website](https://agoncommunity.github.io/agon-docs/).
 
 ## Want to contribute?
 
-Great, please go to the [github repository](https://github.com/AgonPlatform/agon-docs) and create a Pull Request with your changes.
+Great, please go to the [github repository](https://github.com/AgonCommunity/agon-docs) and create a Pull Request with your changes.
 
 ## What is the Agon Light, and what is the Agon Console8
 
