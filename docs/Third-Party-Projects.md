@@ -50,3 +50,9 @@ Sokoban game for AGON
 [https://sijnstra.itch.io/vezza-agon](https://sijnstra.itch.io/vezza-agon)
 
 Play all of the Infocom classics including Zork, along with many hundreds of other text adventrues and games. This z-machine interpreter also supports real-time games. More details and examples are available on the itch.io website above.
+
+## Various utilities for the Agon microcomputer
+
+[https://github.com/Radiotux/Agon-Software](https://github.com/Radiotux/Agon-Software)
+
+Various utilities for the Agon including ping, ftp, get, ntpsync, ifconfig, deltree, minicom, wc, touch, find, locate and more
