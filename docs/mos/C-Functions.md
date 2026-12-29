@@ -18,7 +18,7 @@ Zilog's documentation for their C function calling convention is described in a 
 
 When considering function pointers returned by the `mos_getfunction` API the notes around function naming conventions in Zilog's documentation are not really important.
 
-If you are using these functions from a C program, assuming your compiler understands the Zilog eZ80 C calling convention (which is currently true for all C compilers for the Agon platform) you will need to let your compiler know the function prototype.
+If you are using these functions from a C program, assuming your compiler understands the Zilog eZ80 C calling convention (which is currently true for all C compilers for the Agon) you will need to let your compiler know the function prototype.
 
 The underlying details of how the C function calling convention works should not be important to you if you are only using these functions from C.  You can skip ahead to the descriptions of the [functions available](#functions) from the `mos_getfunction` API.
 

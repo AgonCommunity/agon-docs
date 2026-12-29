@@ -10,7 +10,7 @@ Most of the languages available allow you to code in traditional 16bit or 24bit 
 
 In order to help speed up development, there is also an emulator so your can program and test _most_ code quickly on your PC, before transferring to the Agon.
 
-It doesn't matter which model you own from the Agon platform range of computers, inside they are all the same and can run exactly the same software. The only thing which might make your software be less compatible is if you utilise features from the latest OS builds where another user may not have updated their system. If you intend on sharing your programs, make sure you specifiy the minimum system of MOS/VDP required.
+It doesn't matter which model you own from the Agon range of computers, inside they are all the same and can run exactly the same software. The only thing which might make your software be less compatible is if you utilise features from the latest OS builds where another user may not have updated their system. If you intend on sharing your programs, make sure you specifiy the minimum system of MOS/VDP required.
 
 All languages listed here come with examples to help you get started.
 
@@ -41,22 +41,22 @@ In late 2024 Richard Russell revisited his Z80 BBC BASIC and updated it to inclu
 
 If you have ever written software in z80 Assembly for the Sinclair ZX81, ZX Spectrum, MSX, Amstrad CPC, TRS-80, Nintendo Game Boy, or even the Texas Instruments calulators, then this will be familliar territory for you.
 
-As well as the assembler built into BBC BASIC, there is also a dedicated assembler available in the form of [`ez80asm`](https://github.com/AgonPlatform/agon-ez80asm).
+As well as the assembler built into BBC BASIC, there is also a dedicated assembler available in the form of [`ez80asm`](https://github.com/AgonCommunity/agon-ez80asm).
 
 You can write your code in whatever text editor you like, then assmble your source code with `ez80asm`.  The assembler can be run natively on the Agon itself, or on Mac, Windows, Linux, and even Raspberry Pi.
 
-The latest version of this assembler can be [downloaded here](https://github.com/AgonPlatform/agon-ez80asm/releases/latest).
+The latest version of this assembler can be [downloaded here](https://github.com/AgonCommunity/agon-ez80asm/releases/latest).
 
 
 ### C or C++
 
 Many programmers enjoy coding in C or C++. This language is also available and there are a few options for coding on your desktop PC, then compiling and transferring onto your Agon to run.
 
-[AgonDev](https://github.com/AgonPlatform/agondev) is a modern development toolchain for the Agon based on LLVM and the GNU AS assembler.  Releases are available for ARM-based Macs, and for ARM and x86_64 Linux systems.  Windows users can run AgonDev under WSL (Windows Subsystem for Linux).
+[AgonDev](https://github.com/AgonCommunity/agondev) is a modern development toolchain for the Agon based on LLVM and the GNU AS assembler.  Releases are available for ARM-based Macs, and for ARM and x86_64 Linux systems.  Windows users can run AgonDev under WSL (Windows Subsystem for Linux).
 
 AgonDev is still in active development and is getting more advanced every day.
 
-The latest version of AgonDev can be [downloaded here](https://github.com/AgonPlatform/agondev/releases/latest).
+The latest version of AgonDev can be [downloaded here](https://github.com/AgonCommunity/agondev/releases/latest).
 
 
 ### B Simple
@@ -90,7 +90,7 @@ Download the latest version of [The Agon Emulator](https://github.com/tomm/fab-a
 
 If you have been building your Agon program on a PC (or Mac/Linux), there is a tool available called `Hexload` to help transfer the binary over to your Agon.
 
-Further information and download [Hexload](https://github.com/AgonPlatform/agon-hexload)
+Further information and download [Hexload](https://github.com/AgonCommunity/agon-hexload)
 
 
 Good luck with your programming. There is lots of community help and support available on the [Agon & Console8 Community Discord server](https://discord.com/invite/sN3vXru26s)

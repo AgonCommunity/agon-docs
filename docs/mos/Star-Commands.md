@@ -489,7 +489,7 @@ Set and read the ESP32 real-time clock.
 
 When no parameters are provided, the current date and time will be displayed.  Setting the real-time clock requires a complete set of parameters, including the year, month, day, hour, minute and second.  
 
-It should be noted that the Agon platform has no concept of time zones, or daylight savings time, so you should consider the time set as your local time.
+It should be noted that the Agon has no concept of time zones, or daylight savings time, so you should consider the time set as your local time.
 
 ## `Try`
 

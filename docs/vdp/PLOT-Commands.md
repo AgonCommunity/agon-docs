@@ -70,7 +70,7 @@ The various "Line fill" plot commands have an additional effect, which is to adj
 §§ Support added in Agon Console8 VDP 2.2.0<br>
 §§§ Support added in Agon Console8 VDP 2.6.0<br>
 §§§§ Support added in Agon Console8 VDP 2.7.0<br>
-§§§§§ Support added in Agon Platform VDP 2.16.0<br>
+§§§§§ Support added in Agon Community VDP 2.16.0<br>
 
 
 ## Interaction with GCOL paint modes

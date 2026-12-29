@@ -1,8 +1,8 @@
-# Welcome to the community Agon Platform documentation
+# Welcome to the Agon Community documentation
 
-This is the community-driven documentation for the Agon Platform, covering the Agon Light, Olimex Agon Light 2, and the Agon Console8 hobbyist computers.  It is intended to be a comprehensive guide to the Agon Platform, including Agon MOS and VDP firmware, and the hardware and software that it supports.  It is intended to provide a guide to all of the features of the Agon platform with guidance on how to program for it, with information on the various features provided by different versions of the firmware.
+The Agon Community maintains this guide to the Agon Light, Olimex Agon Light 2 and Agon Console8. It covers the hardware, programming these computers and the features available in each version of the MOS and VDP firmware.
 
-This site is intended to supercede the official documentation, and to provide a more comprehensive and up-to-date guide to the Agon Platform.  It is intended to be a living document, and to be updated as new features are added to the platform.
+This site is intended to supercede the official documentation, and to provide a more comprehensive and up-to-date guide to Agon computers.  It is intended to be a living document, and to be updated as new features are added to the platform.
 
 The original documentation for Quark firmware can be found [here](https://github.com/breakintoprogram/agon-docs/wiki). This community documentation was started because GitHub's wiki system does not allow easy contributions by users, and the original documentation contains some errors and omissions.  We don't use the wiki here, but just markdown files which are also automatically generated into a [website](https://agoncommunity.github.io/agon-docs/).
 
@@ -24,9 +24,9 @@ The eZ80F92 integrates a number of standard peripherals, including a UART, and h
 
 There is a second CPU dedicated to handling video, sound, and keyboard, an ESP32-Pico-D4. This co-processor is linked to the eZ80F92 via a UART (a high speed serial communications link), and acts as a graphics terminal.
 
-## What is the Agon Platform Firmware
+## What is the Agon Community Firmware
 
-The Agon Platform firmware is the software that runs on the Agon Light, Olimex Agon Light 2, and the Agon Console8. It is responsible for managing the hardware, providing a programming environment, and running applications.  It consists of three main components:
+The Agon Community firmware is the software that runs on the Agon Light, Olimex Agon Light 2, and the Agon Console8. It is responsible for managing the hardware, providing a programming environment, and running applications.  It consists of three main components:
 
 * [MOS](MOS.md): Machine Operating System
 * [VDP](VDP.md): Visual Display Processor
@@ -34,13 +34,13 @@ The Agon Platform firmware is the software that runs on the Agon Light, Olimex A
 
 ### What is Agon Quark?
 
-Agon Quark is the name of the original firmware for the Agon Light, and is now deprecated.  The Agon Platform firmware versions are the latest available for your Agon platform computer.
+Agon Quark is the name of the original firmware for the Agon Light, and is now deprecated.  The Agon Community firmware versions are the latest available for your Agon computer.
 
 ## How can I find out more?
 
 The following documents provide some more information
 
-* [Agon Platform theory of operation](Theory-of-operation.md)
+* [Agon theory of operation](Theory-of-operation.md)
 * [External documentation](External-Documentation.md)
 * [Using GPIO](GPIO.md)
 * [The Agon Projects github](Projects.md)
