@@ -130,7 +130,7 @@ No, not unless you will be developing your own Agon MOS firmware AND need to be 
 
 As an example of this, most of the development of the Agon Community MOS firmware has been done without the use of the Zilog SMART cable.
 
-Again, for regular update purposes, the Zilog SMART cable is unnecessary and a waste of money. If it's bricking you're worried about; there is a [simple solution](https://github.com/envenomator/agon-recovery) requiring just a few dupont cables and a clear step-by-step plan to recover your Agon. In any case, you can at least buy a new Agon for the price of the Zilog SMART cable. Ease your worries.
+Again, for regular update purposes, the Zilog SMART cable is unnecessary and a waste of money. If it's bricking you're worried about; there is a [simple solution](https://github.com/AgonCommunity/agon-recovery) requiring just a few dupont cables and a clear step-by-step plan to recover your Agon. In any case, you can at least buy a new Agon for the price of the Zilog SMART cable. Ease your worries.
 
 ## I still would like to buy a Zilog SMART cable. Which one should I get?
 
@@ -268,7 +268,7 @@ The AGON comes pre-shipped with BASIC as it is a good language to start coding w
 
 We would recommend watching and learning these [excellent tutorials](https://www.youtube.com/playlist?list=PL-WZxPxo1iaDnvHoGHXeCdKddYqwPaSUk)
 
-Download the latest version of the [onboard assembler](https://github.com/envenomator/agon-ez80asm/releases). Don't dally using the one that came with your uSD card package, things move quickly in this space - use the latest.
+Download the latest version of the [onboard assembler](https://github.com/AgonCommunity/agon-ez80asm/releases). Don't dally using the one that came with your uSD card package, things move quickly in this space - use the latest.
 
 ## I'd like to start C/C++ programming for the Agon - where might I start?
 
@@ -288,7 +288,7 @@ The community is building out [at set of markdown documents](https://github.com/
 
 ## Is there a documented memory map available to me as a programmer?
 
-A memory map can be found [here](https://github.com/envenomator/Agon/blob/master/Memory%20map.png)
+A memory map can be found [here](https://github.com/AgonCommunity/agondev/blob/master/docs/memory_map.pdf)
 
 ## I'd like to read all details about Agon's ez80 microcontroller
 

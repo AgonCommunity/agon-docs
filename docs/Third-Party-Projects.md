@@ -11,13 +11,13 @@ A batteries-included SDCard template for Agon Light / Agon Light 2 / Console8
 
 ## Flash Updater
 
-[https://github.com/envenomator/agon-flash](https://github.com/envenomator/agon-flash)
+[https://github.com/AgonCommunity/agon-flash](https://github.com/AgonCommunity/agon-flash)
 
 A utility to flash a MOS image to the eZ80F92 Flash without a ZDS USB cable, and to update the VDP firmware.
 
 ## Hex Loader
 
-[https://github.com/envenomator/agon-hexload](https://github.com/envenomator/agon-hexload)
+[https://github.com/AgonCommunity/agon-hexload](https://github.com/AgonCommunity/agon-hexload)
 
 Playing microSD jockey during assemble/compile/transfer/test/debug cycles is no fun at all. This utility shortens this cycle significantly by removing the need to physically bring over new binaries to the Agon.
 
@@ -25,7 +25,7 @@ With the hexload command you are able to transmit Intel I32 hex files to one of 
 
 ## eZ80 Assembler
 
-[https://github.com/envenomator/agon-ez80asm](https://github.com/envenomator/agon-ez80asm)
+[https://github.com/AgonCommunity/agon-ez80asm](https://github.com/AgonCommunity/agon-ez80asm)
 
 A fully-featured eZ80 assembler that runs on the Agon.
 
