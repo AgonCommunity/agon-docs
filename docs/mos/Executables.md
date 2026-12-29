@@ -1,6 +1,6 @@
 # MOS Executables
 
-Executable programs for the Agon platform have, to date, conventionally used a `.bin` file extension.  In principle however any file can be used as an executable.
+Executable programs for the Agon have, to date, conventionally used a `.bin` file extension.  In principle however any file can be used as an executable.
 
 Essentially the process for running any executable is the same.  The following three steps will be performed:
 
@@ -12,7 +12,7 @@ The exact details of these steps may differ and vary slightly depending on the v
 
 MOS essentially supports two different types of programs; ["moslets"](../MOS.md#moslets) and regular programs.
 
-Moslets are always built to be loaded and run at address `0x0B0000`, the start of the "moslet" memory space in the Agon platform's [memory map](../MOS.md#memory-map), and should be smaller than 32 kilobytes in size to fit into that space.
+Moslets are always built to be loaded and run at address `0x0B0000`, the start of the "moslet" memory space in the Agon's [memory map](../MOS.md#memory-map), and should be smaller than 32 kilobytes in size to fit into that space.
 
 Regular programs are usually built to be loaded and run at address `0x040000`, the start of the "user RAM" area of memory.  This is the address that MOS will automatically use when loading and running a program.
 

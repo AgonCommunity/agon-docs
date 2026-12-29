@@ -16,7 +16,7 @@ There are four RST instructions for accessing MOS functionality from Z80.
 - `RST 18h`: Output a stream of characters to the VDP (MOS 1.03 or above)
 - `RST 38h`: Outputs a crash report (MOS 2.3.0 or above)
 
-In addition, if you are using the Zilog ZDS II assembler you may wish to include the file `mos_api.inc` in your project.  The latest Agon Platform (previously known as Console8) version can be found in the folder [src](https://github.com/AgonPlatform/agon-mos/tree/main/src) of project [agon-mos](https://github.com/AgonPlatform/agon-mos).  The original Quark versions of this file can be found in the folder [src](https://github.com/breakintoprogram/agon-./tree/main/src) of project [agon-mos](https://github.com/breakintoprogram/agon-mos).
+In addition, if you are using the Zilog ZDS II assembler you may wish to include the file `mos_api.inc` in your project.  The latest Agon Community (previously known as Console8) version can be found in the folder [src](https://github.com/AgonCommunity/agon-mos/tree/main/src) of project [agon-mos](https://github.com/AgonCommunity/agon-mos).  The original Quark versions of this file can be found in the folder [src](https://github.com/breakintoprogram/agon-./tree/main/src) of project [agon-mos](https://github.com/breakintoprogram/agon-mos).
 
 NB:
 
@@ -1896,7 +1896,7 @@ Returns:
 
 ### `0x9D`: ffs_chdrive
 
-This API is not implemented, as no Agon platform computer currently supports multiple drives.
+This API is not implemented, as no Agon computer currently supports multiple drives.
 
 ### `0x9E`: ffs_getcwd
 

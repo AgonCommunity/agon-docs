@@ -32,7 +32,7 @@ MOS modules will almost certainly be loaded into the ["moslet" area of memory](.
 
 When attempting to use a star command or API call that is implemented in a module, MOS will take care of loading the module into memory as required.  (This will be fairly sophisticated behaviour so as to support calling features in one module present in another module, and so on.)
 
-The reality of the Agon platform however is that access to RAM from the eZ80 CPU is not, and cannot be, restricted.  A program can therefore potentially use the moslet area of memory should it choose to do so.
+The reality of the Agon however is that access to RAM from the eZ80 CPU is not, and cannot be, restricted.  A program can therefore potentially use the moslet area of memory should it choose to do so.
 
 Existing programs may therefore be using the moslet area of memory.  There could therefore be problems if a module is loaded there, as the program's code or data could be overwritten, causing it to crash or behave unexpectedly.
 
