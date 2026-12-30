@@ -2,7 +2,90 @@
 
 There are several different methods of reading the keyboard from within your code, each with advantages and disadvantages, so the method selected will depend on your specific need at that point in your code. You don't have to stick with one method, you can choose the best for a particular task.
 
-## Method 1 - [`mos_getkey`](./API.md#0x00-mos_getkey)
+## Method 1 - [`mos_pollkeyboardevent`](./API.md#0x62-mos_pollkeyboardevent)
+
+Requires MOS 3.2.0 or above.
+
+This call immediately returns `A=1` if there is a buffered key event available, or `A=0` if the key
+event buffer is empty.
+
+If there was a key event it is removed from the event buffer, and the complete event is copied to
+the 4-byte buffer passed in (by pointer) in `DE`.
+
+The event struct (written to `(DE)`) is:
+(DE+0) - ASCII code
+(DE+1) - Modifiers (Alt, CTRL, etc)
+(DE+2) - FabGL vkey code
+(DE+3) - 0 if KEY UP, 1 if KEY DOWN
+
+An example usage (typical for a game, where you would drain the event buffer each game frame):
+
+```
+poll_keyevents:
+	LD A, 62h         ; mos_pollkeyboardevent syscall number
+	LD DE, event      ; DE points to a 4 byte buffer for the event
+	RST.LIL 08h       ; Execute mos_pollkeyboardevent syscall
+	OR A              ; A is 1 if an event was returned, 0 if the buffer was empty
+	RET Z		  ; Buffer empty so done handling keyboard input
+
+	; ... do stuff with keyboard packet in (DE)
+	; (DE+0) = ASCII code
+	; (DE+1) = modifiers,
+	; (DE+2) = virtual key code
+	; (DE+3) = 1 if down, 0 if up
+
+	JR poll_keyevents  ; Finished handling this event. Poll for next event
+
+event:
+	.DS 4         ; define 4 bytes of space for the event
+```
+
+The buffer is cleared whenever a program is started and when it exits.
+
+## Method 2 - [`mos_setkbvector`](./API.md#0x1D-mos_setkbvector)
+
+This is an asynchronous alternative to `mos_pollkeyboardevent`. Instead of polling to see if 
+the keyboard buffer contains an event, you provide a callback that will be called with a pointer 
+to the key event the moment that it is received by MOS.
+
+Example usage:
+```
+setup_kbvector:
+	LD A, 0x1D	; mos_setkbvector syscall number
+	LD C, 0  	; 24-bit vector in HL (do not put MB in top byte)
+	LD HL, key_event_callback
+	RST.LIL 8
+	RET
+
+clear_kbvector_on_exit:
+	LD A, 0x1D
+	LD C, 0
+	LD HL, 0
+	RST.LIL 8
+	RET
+
+key_event_callback:
+	; Key event in `DE`.
+	; (DE+0) = ASCII code
+	; (DE+1) = modifiers,
+	; (DE+2) = virtual key code
+	; (DE+3) = 1 if down, 0 if up
+	; ... do stuff with the key event ...
+	RET
+```
+
+Be sure to un-set your keyboard callback on application exit, otherwise it will continue to
+be called even if the memory is overwritten by a later process.
+
+CAVEATS: The callback is assumed to be a 24-bit pointer to an ADL-mode callback function -- it will not work with a Z80 (16-bit) callback function.
+This is the case EVEN WHEN called with `C=1` to set top byte of the callback address to `mb`. The callback is always called as an ADL function.
+
+## Deprecated Keyboard Functions
+
+The following keyboard functions are flawed in various ways, and provide no functionality
+you can't achieve more easily with `mos_pollkeyboardevent`.
+
+## [`mos_getkey`](./API.md#0x00-mos_getkey)
 
 This call will wait until a key has been pressed, and return the ascii key code of the key which was pressed.
 
@@ -20,7 +103,7 @@ RST.LIL 08h       ; make a MOS call with command 0x00 (mos_getkey).
 The call has not been implemented in AgonDev C, as the same result could be achieved with the next method, using a loop if result is 0.
 
 
-## Method 2 - Single Key Checks
+## Single Key Checks
 
 The MOS API command `mos_sysvars` returns a pointer to the base of the MOS SysVars (system state variables/information) area in IXU as a 24-bit pointer. 
 
@@ -102,7 +185,7 @@ vdp_waitKeyUp();
 
 These are useful for that _press any key to continue_ scenario.
 
-## Method  3 - [`mos_getkbmap`](./API.md#0x1e-mos_getkbmap)       
+## [`mos_getkbmap`](./API.md#0x1e-mos_getkbmap)       
 
 This is probably the most complex method, but also the most comprehensive and flexible. 
 
@@ -208,8 +291,3 @@ myBuffer:
 
 
 In AgonDev C, the function `uint8_t exitCode = mos_editline(buffer, length, flags);` can be used.
-
-
-
-
-
