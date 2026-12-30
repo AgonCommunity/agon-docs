@@ -113,7 +113,7 @@ If you are not comfortable with using developer tools this is probably not the b
 
 Guidance on using other tools can be [found here](https://agoncommunity.github.io/flash/documentation.html).
 
-In general these tools are not recommended for use by end users, as they are not very user friendly.
+In general, these tools are not recommended for use by end users, as they are not very user friendly.
 
 ## Recovery
 
