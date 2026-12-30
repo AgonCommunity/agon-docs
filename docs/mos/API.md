@@ -24,6 +24,7 @@ NB:
     - The Agon MOS RST handlers are written with the assumption that they have been called using `RST.LIS`
     - Programs written to run in Z80 mode, using only plain Z80 opcodes, would therefore need to set up their own RST handlers to call through to to MOS using `RST.LIS`
 - This documentation generally uses the term `RST` in place of `RST.LIS` for simplicity
+- As of MOS 3.2.0, programs can install their own handlers for `RST 08h` to `RST 38h` with the [`mos_setresetvector`](#0x61-mos_setresetvector) API
 - In the `mos_api.inc` file you will find:
     - EQUs for all the MOS commands, data structures and [system state variables (sysvars)](#sysvars)
     - An incomplete list of VDP control variables.  For a full list, see the [VDP documentation](../VDP.md)
@@ -801,6 +802,56 @@ Returns:
 
 - `A`: Status code
 
+### `0x25`: mos_uart0_async_send
+
+Requires MOS 3.2 or above.
+
+Send a block of data to the VDP over UART0, using transmit interrupts so the caller can continue
+working while the upload is in progress.
+
+This call returns immediately and the data is sent in the background. When all the data has been sent,
+the completion callback is called.
+
+Parameters:
+
+- `HL(U)`: Pointer to the data to send
+- `BC(U)`: Number of bytes to send (must not be zero)
+- `DE(U)`: Address of the completion callback
+
+Returns:
+
+- `A`: `0`
+
+Notes:
+
+- Do not modify the data until completion is signalled by the callback.
+- Do not perform any other operations on UART0 until completion is signalled (ie no `rst 0x10`, `rst 0x18` or other `mos_uart0_async_send` call).
+- If the callback is in ADL mode it may return with a simple `RET`.
+- If the callback is in Z80 mode then it must return with `RET.LIS`.
+
+Example (ADL mode):
+
+```asm
+	ld hl, msg
+	ld bc, msg_end - msg
+	ld de, callback
+	ld a, 0x25		; mos_uart0_async_send
+	rst.lil 8
+wait:	ld a, (is_done)		; do other work here, or just wait
+	or a
+	jr z, wait
+	...
+
+callback:
+	ld a, 1
+	ld (is_done), a
+	ret
+
+is_done: db 0
+msg:	db "Hello World! This message was sent in the background with mos_uart0_async_send!\r\n"
+msg_end:
+```
+
 ***
 
 ### `0x28-0x2C`: String functions
@@ -1310,6 +1361,96 @@ This API includes a flags byte which must be set to zero in MOS 3.0.  This is re
 Similarly, if the function number passed to this API is higher than the highest available function, then the API will return a status code of `20` (Invalid command).
 
 Full details of the functions available through this API, and more information about how to use them, can be found in the documentation about [C Functions](./C-Functions.md)
+
+***
+
+### `0x61`: mos_setresetvector
+
+Requires MOS 3.2 or above.
+
+Override one of the ADL reset vectors.
+
+Parameters:
+
+- `E`: The reset vector to replace: `08h`, `10h`, `18h`, `20h`, `28h`, `30h` or `38h`
+- `HLU`: Address of the new ADL-mode handler (24-bit pointer)
+
+Preserves: `BC(U)`, `DE(U)`
+
+Returns:
+
+- `A`: `0`
+- `HLU`: Address of the previous handler (24-bit pointer)
+
+Example usage, which intercepts `RST 0x10` and alters some character before printing:
+
+```
+	.assume adl=1
+	jp start
+	.align 0x40
+	.db "MOS",0,1
+start:
+	ld a, 0x61		; mos_setresetvector
+	ld e, 0x10		; alter rst 0x10
+	ld hl, my_rst10
+	rst.lil 8
+	ld (chain + 1), hl	; save the previous handler
+	ld hl,0
+	ret
+
+my_rst10:
+	cp 32
+	jr c,@skip		; don't modify control characters
+	inc a			; change the character, then pass it to MOS
+@skip:
+chain:	jp 0			; address is set to the previous handler
+```
+
+### `0x62`: mos_pollkeyboardevent
+
+Poll the keyboard event buffer for the next event.
+
+Parameters:
+
+- `DEU`: Pointer to a 4-byte buffer to receive the event
+
+Preserves: `HL(U)`, `BC(U)`, `DE(U)`
+
+Returns:
+
+- `A`: `1` if an event was written to the buffer, `0` if there were no events waiting
+
+The event is written as follows:
+
+| Location | Contents |
+| ------ | -------- |
+| `DE+0` | ASCII code of the key |
+| `DE+1` | Modifier keys |
+| `DE+2` | FabGL virtual key code |
+| `DE+3` | `1` = key down, `0` = key up |
+
+Example (for a CLI program where key up events are ignored):
+
+```asm
+wait_keydown:
+    ld a, 0x62		; mos_pollkeyboardevent
+    ld de, event
+    rst.lil 8
+    or a
+    jr z, wait_keydown		; no event. continue waiting
+    ld a, (event + 3)
+    or a
+    jr z, wait_keydown		; ignore key up events
+
+    ; got keydown. return, with new event in `event` structure
+    ret
+
+event:
+event_ascii: ds 1
+event_kmod: ds 1
+event_vkey: ds 1
+event_isdown: ds 1
+```
 
 ***
 
