@@ -63,7 +63,7 @@ There have been three releases of the Agon VDP firmware that unfortunately conta
 
 ## How to use the online Agon VDP installer {#vdp-installer}
 
-The online [Agon VDP installer](https://envenomator.github.io/) is a web-based tool that allows you to update the VDP firmware on your Agon without needing to download and install the Agon firmware update utility.
+The online [Agon VDP installer](https://agoncommunity.github.io/flash/) is a web-based tool that allows you to update the VDP firmware on your Agon without needing to download and install the Agon firmware update utility.
 
 The online Agon VDP installer will work with any Agon machine, running any firmware version.  Please note though that you should not use this tool unless you are running at least MOS 1.03 - if you are running an older version of MOS then it is very important to [update that first](#update-old).
 
@@ -89,7 +89,7 @@ If your Agon is running older versions of the firmware then you will need to fol
 In general, the simplest way to update your Agon is to follow these two steps:
 
 1. Update MOS to the latest version using the [Agon legacy firmware update utility](https://github.com/AgonPlatform/agon-flashlegacy)
-2. Update your VDP firmware to the latest version using the online [Agon VDP installer](https://envenomator.github.io/)
+2. Update your VDP firmware to the latest version using the online [Agon VDP installer](https://agoncommunity.github.io/flash/)
 
 It is very important that you update MOS first, as there was a change in how MOS and the VDP communicated in early firmware versions.  If you try to update the VDP first then you will not be able to run the Agon legacy firmware update utility, and you will not be able to update MOS.
 
@@ -111,7 +111,7 @@ If you are not comfortable with using developer tools this is probably not the b
 
 ### Using other tools
 
-Guidance on using other tools can be [found here](https://github.com/envenomator/envenomator.github.io).
+Guidance on using other tools can be [found here](https://agoncommunity.github.io/flash/documentation.html).
 
 In general these tools are not recommended for use by end users, as they are not very user friendly.
 
@@ -119,7 +119,7 @@ In general these tools are not recommended for use by end users, as they are not
 
 Usually updating your Agon firmware will go smoothly, and you will not have any problems.
 
-The process of updating the VDP firmware is designed to be as simple and robust as possible, and is designed to be able to recover from all problems.  The VDP actually keeps two copies of its firmware installed, and so in the rare event that something does go wrong when updating the VDP firmware the VDP simply won't switch to the new firmware.  This means that you can safely update your Agon without worrying.  In the incredibly rare event that this does not work then the [online Agon VDP installer](https://envenomator.github.io/) can be used to install the latest VDP firmware.
+The process of updating the VDP firmware is designed to be as simple and robust as possible, and is designed to be able to recover from all problems.  The VDP actually keeps two copies of its firmware installed, and so in the rare event that something does go wrong when updating the VDP firmware the VDP simply won't switch to the new firmware.  This means that you can safely update your Agon without worrying.  In the incredibly rare event that this does not work then the [online Agon VDP installer](https://agoncommunity.github.io/flash/) can be used to install the latest VDP firmware.
 
 It is not possible to make the upgrade process for MOS quite as robust, as it cannot keep two copies of the firmware installed.  There is however an [Agon recovery utility](https://github.com/AgonCommunity/agon-recovery) available.
 
