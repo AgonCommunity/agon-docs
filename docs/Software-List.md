@@ -159,6 +159,9 @@ Use the mouse to move a spade and whack as many moles as possible in 30 seconds.
 [NOMIS](https://github.com/tonedef71/agon-nomis)<br>
 Repeat increasingly long sequences of colours and sounds in a BBC BASIC memory game.
 
+[Nonograms](https://github.com/robogeek42/nono_agonc)<br>
+Picture logic puzzle game in which cells in a grid must be coloured or left blank to reveal a hidden picture
+
 [Nova-Star](https://github.com/NicholasPratt/Nova-Star)<br>
 Face a swarm of alien jellies in a sprite game developed entirely on an Agon Light 2.
 
