@@ -93,6 +93,9 @@ Defend the screen against rows of descending aliens in this Space Invaders adapt
 [Agon Light Text Adventures](https://github.com/The-8bit-Noob/Agon_Light_Text_Adventures)<br>
 A collection of ported adventures with the extra data files some games need alongside their BASIC programs.
 
+[Agonoids](https://github.com/to-pse/agonoids)<br>
+Vector-style arcade space game for the Agon platform
+
 [AgonZone](https://github.com/to-pse/agonzone)<br>
 Drive a tank across a wireframe battlefield in this Battlezone-inspired game for Console8.
 
