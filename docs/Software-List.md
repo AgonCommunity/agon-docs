@@ -1,5 +1,5 @@
 # Software for the Agon platform
-Please note that this list is far from exhaustive. If you have a project that you would like to add to this list, please submit a pull request.
+Please note that this list is far from exhaustive. If you have a project that you would like to add to this list, poftease submit a pull request.
 
 - [Distributions](#distributions)
 - [Editors](#editors)
@@ -424,6 +424,9 @@ Convert a binary file into data statements you can include in assembly source.
 
 [Agon Forth](https://github.com/lennart-benschop/agon-forth)<br>
 Choose between 16-bit Forth in Z80 mode and 24-bit Forth with access to all available RAM.
+
+[KISS](https://github.com/richardturnnidge/kiss)<br>
+Simple language for the Agon Platform
 
 [LZ80N](https://www.c64va.pro/lz80n-agon.html)<br>
 A statically typed, Lua-inspired language and compiler for the Agon Platform
