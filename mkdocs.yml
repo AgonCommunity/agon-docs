@@ -91,15 +91,15 @@ nav:
     - 'Tile Engine': vdp/Tile-Engine.md
     - 'VDP Variables': vdp/VDP-Variables.md
 
-  - 'BBC Basic': BBC-BASIC-for-Agon.md
-  - 'GPIO': GPIO.md
-  - 'Guides':
-    - 'Updating Firmware': Updating-Firmware.md
-  - 'Additional resources':
-    - 'External documentation': External-Documentation.md
-    - 'Third party projects': Third-Party-Projects.md
-
-
+    - ' BBC Basic': BBC-BASIC-for-Agon.md
+    - ' GPIO': GPIO.md
+    - ' Guides':
+      - ' Updating Firmware': Updating-Firmware.md
+      - ' Wi-Fi and Network Connectivity': Wi-Fi-And-Network-Connectivity.md
+    - ' Additional resources':
+      - ' External documentation': External-Documentation.md
+      - ' Third party projects': Third-Party-Projects.md
+        
 markdown_extensions:
   - pymdownx.highlight:
       anchor_linenums: true
