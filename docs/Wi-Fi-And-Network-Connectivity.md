@@ -36,7 +36,7 @@ For intensive data transfers to the microSD card without packet loss, you can us
 
 All signals operate at **3.3V**. Disconnect the factory ESP-01S module if present to avoid electrical contention on `PC1`.
 
-![Agon Light 2 to ESP-12S Wi-Fi Hardware Flow Control Wiring Diagram](https://github.com/Radiotux/agon-docs/blob/main/docs/images/Wiring-Diagram.jpeg)
+![Agon Light 2 to ESP-12S Wi-Fi Hardware Flow Control Wiring Diagram](images/Wiring-Diagram.jpeg)
 
 | Agon GPIO Pin | eZ80 Function | Direction | ESP8266 Pin | ESP Function |
 | :--- | :--- | :---: | :--- | :--- |

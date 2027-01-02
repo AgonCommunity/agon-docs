@@ -42,7 +42,7 @@ event:
 
 The buffer is cleared whenever a program is started and when it exits.
 
-## Method 2 - [`mos_setkbvector`](./API.md#0x1D-mos_setkbvector)
+## Method 2 - [`mos_setkbvector`](./API.md#0x1d-mos_setkbvector)
 
 This is an asynchronous alternative to `mos_pollkeyboardevent`. Instead of polling to see if 
 the keyboard buffer contains an event, you provide a callback that will be called with a pointer 

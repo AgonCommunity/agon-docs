@@ -44,7 +44,7 @@ The following documents provide some more information
 * [External documentation](External-Documentation.md)
 * [Using GPIO](GPIO.md)
 * [The Agon Projects github](Projects.md)
-* [Third party projects](Third-Party-Projects.md)
+* [Software List](Software-List.md)
 * [FAQ](FAQ.md)
 
 ## Where can I buy one?
