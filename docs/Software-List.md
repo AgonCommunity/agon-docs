@@ -407,6 +407,9 @@ Convert a binary file into data statements you can include in assembly source.
 [Agon Forth](https://github.com/lennart-benschop/agon-forth)<br>
 Choose between 16-bit Forth in Z80 mode and 24-bit Forth with access to all available RAM.
 
+[LZ80N](https://www.c64va.pro/lz80n-agon.html)<br>
+A statically typed, Lua-inspired language and compiler for the Agon Platform
+
 [PASTA/80 Compiler](https://github.com/pleumann/pasta80)<br>
 Turbo Pascal 3.0-compatible compiler that generates machine code for classic and modern Z80 machines (currently CP/M, Sinclair ZX Spectrum 48K/128K/Next, and Agon Light/Console8).
 
