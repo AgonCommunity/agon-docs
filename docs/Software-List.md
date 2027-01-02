@@ -213,6 +213,9 @@ Destroy the invaders before your fuel or air runs out in a shooter that uses VDP
 [Tetris](https://github.com/TurBoss/agon-tetris)<br>
 Fit falling blocks into complete rows in an Agon Light version built with z88dk.
 
+[Tetris for the Agon Light](https://github.com/dgreefhorst/Tetris-for-Agon-Light)<br>
+Tetris clone
+
 [The Valley](https://github.com/james7780/The-Valley)<br>
 Explore a fantasy valley in James Higgs’s BBC BASIC conversion of the adventure game.
 
@@ -429,6 +432,9 @@ A single-pass eZ80 assembler designed to accept the same source and command-line
 A cross-development kit with C compilers, an assembler and libraries for Z80-family systems.
 
 ## Sound
+
+[agonAMP](https://github.com/SanPollo/agonAMP)<br>
+Music player, and libraries for use in games, etc.
 
 [Agon Jukebox](https://github.com/bgates747/AgonJukebox)<br>
 Play WAV files from the SD card by streaming audio into alternating VDP buffers.
