@@ -66,7 +66,6 @@ nav:
     - 'FAQ': FAQ.md
     - 'Theory of operation': Theory-of-operation.md
     - 'Programming': Programming.md
-    - 'Projects': Projects.md
   - 'MOS':
       - 'Overview': MOS.md
       - 'Command line': mos/Star-Commands.md

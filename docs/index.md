@@ -43,7 +43,6 @@ The following documents provide some more information
 * [Agon theory of operation](Theory-of-operation.md)
 * [External documentation](External-Documentation.md)
 * [Using GPIO](GPIO.md)
-* [The Agon Projects github](Projects.md)
 * [Software List](Software-List.md)
 * [FAQ](FAQ.md)
 
