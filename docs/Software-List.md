@@ -81,6 +81,9 @@ Line up three marks in a cube, play against the computer or reverse the goal in 
 [AgCadia](https://peteshobby.itch.io/agcadia)<br>
 A wave-based space shooter inspired by Arcadia on the ZX Spectrum.
 
+[Agon Invaders](https://github.com/lperry65/agon-invaders)<br>
+A free game for the Agon Platform, by Lee Perry, in the style of the 1978 arcade game Space Invaders
+
 [AgonLight Game Library](https://github.com/eightbitswide/AgonLight-Game-Library)<br>
 BBC Micro and Electron games converted for Agon Light and Console8, including Grand Prix.
 
