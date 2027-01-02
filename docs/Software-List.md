@@ -219,6 +219,9 @@ Destroy the invaders before your fuel or air runs out in a shooter that uses VDP
 [Steady Eddy](https://github.com/lovejoy777/Steady_Eddy)<br>
 2D Platformer for the Agon Light 2 & Agon Console8
 
+[Tale of Ancient Land](https://github.com/pleumann/adventure)<br>
+Adaption of Delysio's Tale of Ancient Land to the PASTA/80 compiler
+
 [Tetris](https://github.com/TurBoss/agon-tetris)<br>
 Fit falling blocks into complete rows in an Agon Light version built with z88dk.
 
