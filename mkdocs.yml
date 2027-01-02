@@ -97,7 +97,7 @@ nav:
     - 'Updating Firmware': Updating-Firmware.md
   - 'Additional resources':
     - 'External documentation': External-Documentation.md
-    - 'Third party projects': Third-Party-Projects.md
+    - 'Software List': Software-List.md
 
 
 markdown_extensions:
