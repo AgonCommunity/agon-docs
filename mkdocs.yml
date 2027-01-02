@@ -3,7 +3,7 @@
 # Clone the GitHub agon-docs repo locally, then on the command line:
 #
 #   cd /github/agon-docs
-#   python -m venv venv
+#   python3.12 -m venv venv
 #   source venv/bin/activate
 #   pip install -r requirements.txt
 #   mkdocs serve
@@ -66,6 +66,7 @@ nav:
     - 'FAQ': FAQ.md
     - 'Theory of operation': Theory-of-operation.md
     - 'Programming': Programming.md
+    - 'Projects': Projects.md
   - 'MOS':
       - 'Overview': MOS.md
       - 'Command line': mos/Star-Commands.md

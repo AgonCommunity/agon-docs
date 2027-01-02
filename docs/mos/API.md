@@ -1306,7 +1306,7 @@ All of the API calls in this range require MOS 3.0 or above.
 
 ### `0x40`: mos_clearvdpflags
 
-Clears [VDP protocol status flags](#VDP-pflags-vdpflags) from the `sysvar_vpd_pflags` [sysvar](#sysvars).
+Clears [VDP protocol status flags](#vdp-pflags-vdpflags) from the `sysvar_vpd_pflags` [sysvar](#sysvars).
 
 Bits in this status value will be set when various different VDP Protocol message packet types are received by MOS from the VDP.  Such packets may be sent for user-initiated actions, such as pressing a key on the keyboard, or moving the mouse, or for system-initiated actions, such as a VDU command being sent to the VDP.  Please note that in general use these bits are not automatically cleared, so if you wish to detect a response from the VDP to a VDU command your program sends it is important to clear out the corresponding protocol flags before sending the command.  You can then use the [`mos_waitforvdpflags`](#0x41-mos_waitforvdpflags) API call to wait for the VDP to respond, and check the status of the flags in `sysvar_vpd_pflags` to see if the command was successful.
 
@@ -1322,7 +1322,7 @@ Returns:
 
 ### `0x41`: mos_waitforvdpflags
 
-Waits for corresponding [VDP protocol status flags](#VDP-pflags-vdpflags) to be set in the `sysvar_vpd_pflags` [sysvar](#sysvars).
+Waits for corresponding [VDP protocol status flags](#vdp-pflags-vdpflags) to be set in the `sysvar_vpd_pflags` [sysvar](#sysvars).
 
 Typically your program should first clear whichever protocol flag you are interested in detecting, using the [`mos_clearvdpflags`](#0x40-mos_clearvdpflags) API call.  Once you have done that, you should send a VDU command to the VDP for which you are expecting a response, and then use this API call to wait for that response to be received.
 
