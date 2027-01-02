@@ -210,6 +210,9 @@ Shoot alien birds that hatch, grow and split into smaller attackers across succe
 [Starship Sentinel](https://github.com/richardturnnidge/starship_sentinel)<br>
 Destroy the invaders before your fuel or air runs out in a shooter that uses VDP transformations.
 
+[Steady Eddy](https://github.com/lovejoy777/Steady_Eddy)<br>
+2D Platformer for the Agon Light 2 & Agon Console8
+
 [Tetris](https://github.com/TurBoss/agon-tetris)<br>
 Fit falling blocks into complete rows in an Agon Light version built with z88dk.
 
