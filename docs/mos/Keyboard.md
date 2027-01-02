@@ -267,7 +267,7 @@ Various flags can be set depending on required functionality:
 
 Bit 0 of the flags defines if the buffer is to be cleared before displaying. This allow the previous history to be used as default, or cleared.
 
-Bit 1 of the flags allows the tAB key to be used for auto-completion of MOS commands and filenames.
+Bit 1 of the flags allows the TAB key to be used for auto-completion of MOS commands and filenames.
 
 Bit 2 of the flags can be set to disable hotkeys.
 
